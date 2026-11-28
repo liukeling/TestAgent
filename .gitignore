@@ -17,6 +17,9 @@ test_db/
 # 知识库加载记录
 load_infos.json
 
+# 会话状态落盘
+session_store/
+
 # IDE
 .idea/
 .vscode/

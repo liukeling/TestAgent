@@ -5,7 +5,7 @@ from pathlib import Path
 
 from langchain_text_splitters import RecursiveCharacterTextSplitter
 
-from utils.ollama_tools import embed_texts
+from utils.config import rag_file_path
 
 #向量数据库
 client = chromadb.PersistentClient(path="./test_db")
@@ -13,7 +13,7 @@ client = chromadb.PersistentClient(path="./test_db")
 collection = client.get_or_create_collection(name="test_base")
 
 #rag 文档路径
-filePath = "D:\\ragFiles\\";
+filePath = rag_file_path
 splitter = RecursiveCharacterTextSplitter(chunk_size=600,chunk_overlap=120)
 
 #配置读写- 用于储存当前路径{@filePath}下 文档的加载信息 

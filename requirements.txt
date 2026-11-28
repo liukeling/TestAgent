@@ -1,3 +1,6 @@
 ollama
 chromadb
 fastapi
+uvicorn
+langchain-text-splitters
+python-multipart
